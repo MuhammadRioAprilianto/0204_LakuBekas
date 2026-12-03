@@ -1,5 +1,16 @@
-# Project exclude paths
+# Gradle
 /.gradle/
-/app/build/
-/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/
 /build/
+/app/build/
+**/build/
+
+# Local Android configuration
+/local.properties
+
+# Android Studio
+/.idea/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
