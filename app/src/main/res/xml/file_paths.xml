@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Folder yang boleh dibagikan melalui FileProvider (SRS 3.13). -->
+<paths>
+    <!-- Nota transaksi PDF: filesDir/receipts/ -->
+    <files-path name="receipts" path="receipts/" />
+    <!-- Foto sementara hasil kamera: cacheDir/camera/ -->
+    <cache-path name="camera" path="camera/" />
+</paths>
